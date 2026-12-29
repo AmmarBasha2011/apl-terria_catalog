@@ -1,0 +1,20 @@
+{
+  "name": "terria_catalog",
+  "package": "terria-catalog",
+  "version": "1.0.0",
+  "title": "مكتبة terria_catalog للغة APL",
+  "description": "مكتبة terria_catalog للغة APL. كلمات عربية للغة APL تلف حزمة terria_catalog.",
+  "entry": "terria_catalog_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "terria-catalog"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "terria_catalog"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-terria_catalog"
+}
