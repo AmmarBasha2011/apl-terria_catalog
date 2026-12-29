@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة terria_catalog للغة APL
 
 مكتبة terria_catalog للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `terria_catalog`.
